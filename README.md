@@ -48,31 +48,51 @@ yashendra = Developer(
 
 <div align="center">
 
-**— Languages & Databases —**
+**— Languages &amp; Databases —**
 
-![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=00D4FF)
-![Java](https://img.shields.io/badge/Java-0d1117?style=for-the-badge&logo=openjdk&logoColor=00D4FF)
-![C](https://img.shields.io/badge/C-0d1117?style=for-the-badge&logo=c&logoColor=00D4FF)
-![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=00D4FF)
-![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=00D4FF)
-![MySQL](https://img.shields.io/badge/MySQL-0d1117?style=for-the-badge&logo=mysql&logoColor=00D4FF)
+<p>
+  <img src="https://img.shields.io/badge/Python-1E293B?style=for-the-badge&logo=python&logoColor=38BDF8" height="32" alt="Python"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/Java-1E293B?style=for-the-badge&logo=openjdk&logoColor=38BDF8" height="32" alt="Java"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/C-1E293B?style=for-the-badge&logo=c&logoColor=38BDF8" height="32" alt="C"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/JavaScript-1E293B?style=for-the-badge&logo=javascript&logoColor=38BDF8" height="32" alt="JavaScript"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/TypeScript-1E293B?style=for-the-badge&logo=typescript&logoColor=38BDF8" height="32" alt="TypeScript"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/MySQL-1E293B?style=for-the-badge&logo=mysql&logoColor=38BDF8" height="32" alt="MySQL"/>
+</p>
 
-**— Frameworks & Tools —**
+**— Frameworks &amp; Tools —**
 
-![Django](https://img.shields.io/badge/Django-0d1117?style=for-the-badge&logo=django&logoColor=00D4FF)
-![React](https://img.shields.io/badge/React-0d1117?style=for-the-badge&logo=react&logoColor=00D4FF)
-![HTML5](https://img.shields.io/badge/HTML5-0d1117?style=for-the-badge&logo=html5&logoColor=00D4FF)
-![CSS3](https://img.shields.io/badge/CSS3-0d1117?style=for-the-badge&logo=css3&logoColor=00D4FF)
-![Git](https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=00D4FF)
-![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=00D4FF)
-![VS Code](https://img.shields.io/badge/VS_Code-0d1117?style=for-the-badge&logo=visual-studio-code&logoColor=00D4FF)
+<p>
+  <img src="https://img.shields.io/badge/Django-1E293B?style=for-the-badge&logo=django&logoColor=38BDF8" height="32" alt="Django"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/React-1E293B?style=for-the-badge&logo=react&logoColor=38BDF8" height="32" alt="React"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/HTML5-1E293B?style=for-the-badge&logo=html5&logoColor=38BDF8" height="32" alt="HTML5"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/CSS3-1E293B?style=for-the-badge&logo=css&logoColor=38BDF8" height="32" alt="CSS3"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/Git-1E293B?style=for-the-badge&logo=git&logoColor=38BDF8" height="32" alt="Git"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/GitHub-1E293B?style=for-the-badge&logo=github&logoColor=38BDF8" height="32" alt="GitHub"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/VS_Code-1E293B?style=for-the-badge&logo=vscodium&logoColor=38BDF8" height="32" alt="VS Code"/>
+</p>
 
 **— Core Strengths —**
 
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-00D4FF?style=for-the-badge&labelColor=0d1117)
-![Power BI](https://img.shields.io/badge/Power_BI-00D4FF?style=for-the-badge&labelColor=0d1117)
-![DSA](https://img.shields.io/badge/DSA_%26_Algorithms-00D4FF?style=for-the-badge&labelColor=0d1117)
-![Full Stack](https://img.shields.io/badge/Full_Stack_Dev-00D4FF?style=for-the-badge&labelColor=0d1117)
+<p>
+  <img src="https://img.shields.io/badge/Machine_Learning-1E3A8A?style=for-the-badge&logo=scikitlearn&logoColor=38BDF8" height="32" alt="Machine Learning"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/Power_BI-1E3A8A?style=for-the-badge&logo=powerbi&logoColor=38BDF8" height="32" alt="Power BI"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/DSA_%26_Algorithms-1E3A8A?style=for-the-badge&logo=leetcode&logoColor=38BDF8" height="32" alt="DSA"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/Full_Stack_Dev-1E3A8A?style=for-the-badge&logo=vercel&logoColor=38BDF8" height="32" alt="Full Stack"/>
+</p>
 
 </div>
 
@@ -175,10 +195,13 @@ yashendra = Developer(
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=00D4FF)](https://github.com/Yashendra-org)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=00D4FF)](https://www.linkedin.com/in/yashendra-kumar2007/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-0d1117?style=for-the-badge&logo=leetcode&logoColor=00D4FF)](https://leetcode.com/u/Yashendra_kumar/)
-[![Gmail](https://img.shields.io/badge/Gmail-0d1117?style=for-the-badge&logo=gmail&logoColor=00D4FF)](mailto:yashendrakumar789@gmail.com)
+<a href="https://github.com/Yashendra-org"><img src="https://img.shields.io/badge/GitHub-1E293B?style=for-the-badge&logo=github&logoColor=38BDF8" height="34" alt="GitHub"/></a>
+&nbsp;
+<a href="https://www.linkedin.com/in/yashendra-kumar2007/"><img src="https://img.shields.io/badge/LinkedIn-1E293B?style=for-the-badge&logo=linkedin&logoColor=38BDF8" height="34" alt="LinkedIn"/></a>
+&nbsp;
+<a href="https://leetcode.com/u/Yashendra_kumar/"><img src="https://img.shields.io/badge/LeetCode-1E293B?style=for-the-badge&logo=leetcode&logoColor=38BDF8" height="34" alt="LeetCode"/></a>
+&nbsp;
+<a href="mailto:yashendrakumar789@gmail.com"><img src="https://img.shields.io/badge/Gmail-1E293B?style=for-the-badge&logo=gmail&logoColor=38BDF8" height="34" alt="Gmail"/></a>
 
 <br/>
 
