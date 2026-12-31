@@ -1,6 +1,6 @@
 ﻿<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e3a8a,100:00d4ff&height=220&section=header&text=Yashendra%20Kumar&fontSize=62&fontColor=ffffff&fontAlignY=40&desc=AI%20%26%20Data%20Science%20%E2%80%A2%20Full-Stack%20Developer&descSize=18&descAlignY=62&animation=twinkling" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,14,20&height=220&section=header&text=Yashendra%20Kumar&fontSize=62&fontColor=fff&fontAlignY=40&desc=AI%20%26%20Data%20Science%20%7C%20Full-Stack%20Developer&descSize=18&descAlignY=62&animation=twinkling" width="100%"/>
 
 <br/>
 
@@ -181,6 +181,6 @@ yashendra = Developer(
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e3a8a,100:00d4ff&height=130&section=footer&text=Learning%20by%20building%2C%20one%20commit%20at%20a%20time.&fontSize=16&fontColor=ffffff&fontAlignY=65&animation=twinkling" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,14,20&height=130&section=footer&text=Learning%20by%20building%2C%20one%20commit%20at%20a%20time.&fontSize=16&fontColor=fff&fontAlignY=65&animation=twinkling" width="100%"/>
 
 </div>
