@@ -134,32 +134,28 @@ life_philosophy: "Learning by building, one commit at a time."
 <br/>
 
 <div align="center">
-  <a href="https://github.com/Yashendra-org/portfolio">
-    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Yashendra-org&repo=portfolio&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=667eea&icon_color=764ba2&text_color=c9d1d9&border_radius=12" />
+  <a href="https://github.com/Yashendra-org/SmarthAI">
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Yashendra-org&repo=SmarthAI&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=667eea&icon_color=764ba2&text_color=c9d1d9&border_radius=12" alt="SmarthAI" />
   </a>
   
   <br/><br/>
   
   <!-- Interactive Portfolio Walkthrough Animation -->
-  <img src="./assets/portfolio-walkthrough-v5.webp" width="550" style="border-radius: 8px;" alt="Portfolio Website Walkthrough"/>
+  <img src="./assets/portfolio-walkthrough-v6.webp" width="550" style="border-radius: 8px;" alt="Portfolio Website Walkthrough"/>
 </div>
 
 <br/>
 
 | 🌟 Project | 💡 Description | 🛠 Stack |
 |:--|:--|:--|
-| [🌐 Personal Portfolio](https://github.com/Yashendra-org/Portfolio) | Personal developer portfolio website showcasing skills, projects, and contact details | HTML · CSS · JavaScript |
+| [🌐 Personal Portfolio](https://github.com/Yashendra-org) | Interactive 3D developer portfolio website showcasing skills, projects, certificates, and contact details | React · TypeScript · Three.js · GSAP |
+| [🧠 SmarthAI](https://github.com/Yashendra-org/SmarthAI) | AI-powered smart assistant project | Python · AI |
 | [🤖 Profile Dashboard](https://github.com/Yashendra-org/Yashendra-org) | Custom profile dashboard repository showcasing engineering stats | Markdown · GitHub Actions |
 
 </details>
 
 <img src="./assets/divider.svg" width="100%"/>
 
-<div align="center">
-  <img src="./assets/ai-training.svg" alt="Model Training Pipeline Animation" width="100%"/>
-</div>
-
-<br/>
 
 <!-- ═══════════════════════════════════════════════════════════════════════════ -->
 <!-- 📊 GITHUB ANALYTICS                                                         -->
@@ -316,24 +312,6 @@ life_philosophy: "Learning by building, one commit at a time."
 <br/>
 
 <img src="./assets/divider.svg" width="100%"/>
-
-<br/>
-
-<!-- ═══════════════════════════════════════════════════════════════════════════ -->
-<!-- 💭 RANDOM DEV QUOTE                                                         -->
-<!-- ═══════════════════════════════════════════════════════════════════════════ -->
-
-<div align="center">
-  
-  ### 💭 Random Dev Quote
-  
-  <br/>
-  
-  <a href="https://github.com/Yashendra-org">
-    <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" width="60%"/>
-  </a>
-  
-</div>
 
 <br/>
 
