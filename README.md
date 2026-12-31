@@ -1,4 +1,4 @@
-<!-- 
+﻿<!-- 
 ╔══════════════════════════════════════════════════════════════════════════════╗
 ║                                                                              ║
 ║   ██╗   ██╗ █████╗ ███████╗██╗  ██╗███████╗███╗   ██╗██████╗ ██████╗  █████╗  ║
@@ -38,24 +38,36 @@
   <a href="https://github.com/Yashendra-org?tab=followers">
     <img src="https://img.shields.io/github/followers/Yashendra-org?label=Followers&style=flat-square&color=667eea&labelColor=1a1b26" alt="Followers"/>
   </a>
+  &nbsp;
+  <a href="https://github.com/Yashendra-org">
+    <img src="https://img.shields.io/github/stars/Yashendra-org?label=Stars&style=flat-square&color=764ba2&labelColor=1a1b26" alt="Stars"/>
+  </a>
   
 </div>
 
+<br/>
+
 <!-- ═══════════════════════════════════════════════════════════════════════════ -->
-<!-- 💻 LAPTOP PORTFOLIO ANIMATION                                               -->
+<!-- 🖥️ TERMINAL INTRO SECTION                                                   -->
 <!-- ═══════════════════════════════════════════════════════════════════════════ -->
 
 <div align="center">
-  <img src="./assets/laptop-opening.svg" alt="Laptop Opening Animation" width="700"/>
+  <img src="./assets/terminal-intro.svg" alt="Terminal Introduction" width="650"/>
 </div>
 
+<br/>
+
 <img src="./assets/divider.svg" width="100%"/>
+
+<br/>
 
 <!-- ═══════════════════════════════════════════════════════════════════════════ -->
 <!-- 👤 ABOUT ME SECTION                                                          -->
 <!-- ═══════════════════════════════════════════════════════════════════════════ -->
 
 <img src="./assets/section-about.svg" width="180"/>
+
+<br/><br/>
 
 <table>
 <tr>
@@ -74,7 +86,12 @@ areas_of_expertise:
   - 🌐 Full-Stack Web Development (Django/React)
   - 🧠 Machine Learning Algorithms
   - 📊 Data Analytics & Power BI
-  
+
+currently_building:
+  - AI Agents & RAG Systems
+  - Full-Stack Web Applications
+  - Interactive Data Dashboards
+
 life_philosophy: "Learning by building, one commit at a time."
 ```
 
@@ -103,10 +120,13 @@ life_philosophy: "Learning by building, one commit at a time."
 </table>
 
 <br/>
+
 <img src="./assets/divider.svg" width="100%"/>
 
+<br/>
+
 <!-- ═══════════════════════════════════════════════════════════════════════════ -->
-<!-- 📁 EXPERIENCE SECTION                                                        -->
+<!-- 💼 EXPERIENCE SECTION                                                        -->
 <!-- ═══════════════════════════════════════════════════════════════════════════ -->
 
 <h3>💼 Experience</h3>
@@ -123,45 +143,87 @@ life_philosophy: "Learning by building, one commit at a time."
 
 </details>
 
-<img src="./assets/divider.svg" width="100%"/>
-
-<!-- ═══════════════════════════════════════════════════════════════════════════ -->
-<!-- 🚀 PROJECTS SHOWCASE                                                        -->
-<!-- ═══════════════════════════════════════════════════════════════════════════ -->
-
-<details>
-<summary><b>📂 Click to Expand: Featured Projects Showcase</b></summary>
 <br/>
 
+<img src="./assets/divider.svg" width="100%"/>
+
+<br/>
+
+<!-- ═══════════════════════════════════════════════════════════════════════════ -->
+<!-- 🌟 FEATURED PROJECTS                                                        -->
+<!-- ═══════════════════════════════════════════════════════════════════════════ -->
+
+### 🌟 Featured Projects
+
 <div align="center">
-  <a href="https://github.com/Yashendra-org/SmarthAI">
-    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Yashendra-org&repo=SmarthAI&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=667eea&icon_color=764ba2&text_color=c9d1d9&border_radius=12" alt="SmarthAI" />
-  </a>
-  
+
+  <!-- Interactive Portfolio Walkthrough Video -->
+  <img src="./assets/portfolio-walkthrough-v6.webp" width="600" style="border-radius: 8px;" alt="Portfolio Website Walkthrough"/>
+
   <br/><br/>
-  
-  <!-- Interactive Portfolio Walkthrough Animation -->
-  <img src="./assets/portfolio-walkthrough-v6.webp" width="550" style="border-radius: 8px;" alt="Portfolio Website Walkthrough"/>
+
+  <a href="https://github.com/Yashendra-org/SmarthAI">
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Yashendra-org&repo=SmarthAI&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=667eea&icon_color=764ba2&text_color=c9d1d9&border_radius=12" alt="SmarthAI"/>
+  </a>
+  &nbsp;
+  <a href="https://github.com/Yashendra-org/EcoPolicy-RAG-an-AI-powered-Municipal-Waste-Sustainability-Policy-Assistant">
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Yashendra-org&repo=EcoPolicy-RAG-an-AI-powered-Municipal-Waste-Sustainability-Policy-Assistant&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=667eea&icon_color=764ba2&text_color=c9d1d9&border_radius=12" alt="EcoPolicy-RAG"/>
+  </a>
+
+  <br/><br/>
+
+  <a href="https://github.com/Yashendra-org/Ecom-Purchase-Predictor">
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Yashendra-org&repo=Ecom-Purchase-Predictor&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=667eea&icon_color=764ba2&text_color=c9d1d9&border_radius=12" alt="Ecom-Purchase-Predictor"/>
+  </a>
+  &nbsp;
+  <a href="https://github.com/Yashendra-org/Form-Fixer">
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Yashendra-org&repo=Form-Fixer&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=667eea&icon_color=764ba2&text_color=c9d1d9&border_radius=12" alt="Form-Fixer"/>
+  </a>
+
 </div>
 
 <br/>
 
-| 🌟 Project | 💡 Description | 🛠 Stack |
-|:--|:--|:--|
-| [🌐 Personal Portfolio](https://github.com/Yashendra-org) | Interactive 3D developer portfolio website showcasing skills, projects, certificates, and contact details | React · TypeScript · Three.js · GSAP |
-| [🧠 SmarthAI](https://github.com/Yashendra-org/SmarthAI) | AI-powered smart assistant project | Python · AI |
-| [🤖 Profile Dashboard](https://github.com/Yashendra-org/Yashendra-org) | Custom profile dashboard repository showcasing engineering stats | Markdown · GitHub Actions |
+| Project | What it is |
+|---------|------------|
+| [**🌐 Personal Portfolio**](https://github.com/Yashendra-org) | Interactive 3D developer portfolio (React + TypeScript + Three.js + GSAP + WebGL) |
+| [**🧠 SmarthAI**](https://github.com/Yashendra-org/SmarthAI) | AI-powered smart assistant project |
+| [**♻️ EcoPolicy-RAG**](https://github.com/Yashendra-org/EcoPolicy-RAG-an-AI-powered-Municipal-Waste-Sustainability-Policy-Assistant) | AI-powered Municipal Waste & Sustainability Policy RAG Assistant |
+| [**🛒 Ecom-Purchase-Predictor**](https://github.com/Yashendra-org/Ecom-Purchase-Predictor) | Machine Learning e-commerce purchase prediction system |
+| [**📝 Form-Fixer**](https://github.com/Yashendra-org/Form-Fixer) | Web app for smart form validation and fixing |
 
-</details>
+<br/>
+
+<!-- ═══════════════════════════════════════════════════════════════════════════ -->
+<!-- 🏆 ACHIEVEMENTS SECTION                                                     -->
+<!-- ═══════════════════════════════════════════════════════════════════════════ -->
+
+<img src="./assets/section-trophy.svg" width="200"/>
+
+<br/><br/>
+
+<div align="center">
+  
+  <!-- GitHub Trophies -->
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <img src="https://github-trophies.vercel.app/?username=Yashendra-org&theme=discord&no-frame=true&no-bg=true&column=7&margin-w=10" alt="GitHub Trophies" width="100%"/>
+  </a>
+  
+</div>
+
+<br/>
 
 <img src="./assets/divider.svg" width="100%"/>
 
+<br/>
 
 <!-- ═══════════════════════════════════════════════════════════════════════════ -->
 <!-- 📊 GITHUB ANALYTICS                                                         -->
 <!-- ═══════════════════════════════════════════════════════════════════════════ -->
 
 <img src="./assets/section-stats.svg" width="220"/>
+
+<br/><br/>
 
 <div align="center">
   
@@ -183,17 +245,15 @@ life_philosophy: "Learning by building, one commit at a time."
   
   <br/><br/>
   
-  <!-- Snake Contribution Animation -->
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yashendra-org/Yashendra-org/output/github-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yashendra-org/Yashendra-org/output/github-snake.svg"/>
-    <img alt="GitHub Snake" src="https://raw.githubusercontent.com/Yashendra-org/Yashendra-org/output/github-snake-dark.svg" width="100%"/>
-  </picture>
+  <!-- Activity Graph -->
+  <a href="https://github.com/Yashendra-org">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Yashendra-org&bg_color=0d1117&color=667eea&line=764ba2&point=c9d1d9&area=true&area_color=667eea&hide_border=true&custom_title=📈%20Contribution%20Activity" width="95%" alt="Activity Graph"/>
+  </a>
   
   <br/><br/>
   
   <!-- Additional Stats Cards -->
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Yashendra-org&theme=tokyonight" width="100%" alt="Profile Details"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Yashendra-org&theme=tokyonight" width="95%" alt="Profile Details"/>
   
 </div>
 
@@ -208,6 +268,8 @@ life_philosophy: "Learning by building, one commit at a time."
 <!-- ═══════════════════════════════════════════════════════════════════════════ -->
 
 <img src="./assets/section-game.svg" width="280"/>
+
+<br/><br/>
 
 <div align="center">
   
@@ -224,6 +286,11 @@ life_philosophy: "Learning by building, one commit at a time."
   
 </div>
 
+<br/>
+
+<img src="./assets/divider.svg" width="100%"/>
+
+<br/>
 
 <!-- ═══════════════════════════════════════════════════════════════════════════ -->
 <!-- ⚡ TECH STACK                                                               -->
@@ -231,10 +298,12 @@ life_philosophy: "Learning by building, one commit at a time."
 
 <img src="./assets/section-tech.svg" width="180"/>
 
+<br/><br/>
+
 <div align="center">
 
 <!-- 💻 LANGUAGES & DATA -->
-<h4>💻 Languages & Databases</h4>
+<h4>💻 Languages &amp; Databases</h4>
 <p>
   <a href="https://www.python.org/" target="_blank"><img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python" title="Python"/></a>
   <a href="https://www.oracle.com/java/" target="_blank"><img src="https://skillicons.dev/icons?i=java&theme=dark" alt="Java" title="Java"/></a>
@@ -281,10 +350,42 @@ life_philosophy: "Learning by building, one commit at a time."
 <br/>
 
 <!-- ═══════════════════════════════════════════════════════════════════════════ -->
+<!-- 🔥 CURRENTLY WORKING ON                                                     -->
+<!-- ═══════════════════════════════════════════════════════════════════════════ -->
+
+<div align="center">
+  
+### ⚡ Currently Building &amp; Learning
+
+<br/>
+
+<a href="https://github.com/Yashendra-org">
+  <img src="https://img.shields.io/badge/🤖_AI_Agents-RAG_Systems-667eea?style=for-the-badge&labelColor=1a1b26"/>
+</a>
+&nbsp;
+<a href="https://github.com/Yashendra-org">
+  <img src="https://img.shields.io/badge/🧠_Data_Science-Machine_Learning-764ba2?style=for-the-badge&labelColor=1a1b26"/>
+</a>
+&nbsp;
+<a href="https://github.com/Yashendra-org">
+  <img src="https://img.shields.io/badge/🌐_Full_Stack-Django_&_React-f093fb?style=for-the-badge&labelColor=1a1b26"/>
+</a>
+
+</div>
+
+<br/>
+
+<img src="./assets/divider.svg" width="100%"/>
+
+<br/>
+
+<!-- ═══════════════════════════════════════════════════════════════════════════ -->
 <!-- 🌐 CONNECT WITH ME                                                          -->
 <!-- ═══════════════════════════════════════════════════════════════════════════ -->
 
 <img src="./assets/section-connect.svg" width="160"/>
+
+<br/><br/>
 
 <div align="center">
   
@@ -305,10 +406,6 @@ life_philosophy: "Learning by building, one commit at a time."
 </a>
 
 </div>
-
-<br/>
-
-<img src="./assets/divider.svg" width="100%"/>
 
 <br/>
 
