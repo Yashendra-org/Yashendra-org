@@ -87,23 +87,32 @@ yashendra = Developer(
 
 <br/><br/>
 
-<a href="https://github.com/Yashendra-org/SmarthAI">
-  <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Yashendra-org&repo=SmarthAI&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00D4FF&icon_color=00D4FF&text_color=c9d1d9&border_radius=12" alt="SmarthAI"/>
-</a>
-&nbsp;
-<a href="https://github.com/Yashendra-org/EcoPolicy-RAG-an-AI-powered-Municipal-Waste-Sustainability-Policy-Assistant">
-  <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Yashendra-org&repo=EcoPolicy-RAG-an-AI-powered-Municipal-Waste-Sustainability-Policy-Assistant&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00D4FF&icon_color=00D4FF&text_color=c9d1d9&border_radius=12" alt="EcoPolicy-RAG"/>
-</a>
-
-<br/><br/>
-
-<a href="https://github.com/Yashendra-org/Ecom-Purchase-Predictor">
-  <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Yashendra-org&repo=Ecom-Purchase-Predictor&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00D4FF&icon_color=00D4FF&text_color=c9d1d9&border_radius=12" alt="Ecom-Purchase-Predictor"/>
-</a>
-&nbsp;
-<a href="https://github.com/Yashendra-org/Form-Fixer">
-  <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Yashendra-org&repo=Form-Fixer&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00D4FF&icon_color=00D4FF&text_color=c9d1d9&border_radius=12" alt="Form-Fixer"/>
-</a>
+<table>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/Yashendra-org/EcoPolicy-RAG-an-AI-powered-Municipal-Waste-Sustainability-Policy-Assistant">
+        <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Yashendra-org&repo=EcoPolicy-RAG-an-AI-powered-Municipal-Waste-Sustainability-Policy-Assistant&theme=tokyonight&bg_color=161b22&border_color=1f2937&title_color=00D4FF&icon_color=00D4FF&text_color=c9d1d9&border_radius=12" alt="EcoPolicy-RAG" width="100%"/>
+      </a>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/Yashendra-org/Ecom-Purchase-Predictor">
+        <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Yashendra-org&repo=Ecom-Purchase-Predictor&theme=tokyonight&bg_color=161b22&border_color=1f2937&title_color=00D4FF&icon_color=00D4FF&text_color=c9d1d9&border_radius=12" alt="Ecom-Purchase-Predictor" width="100%"/>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/Yashendra-org/SmarthAI">
+        <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Yashendra-org&repo=SmarthAI&theme=tokyonight&bg_color=161b22&border_color=1f2937&title_color=00D4FF&icon_color=00D4FF&text_color=c9d1d9&border_radius=12" alt="SmarthAI" width="100%"/>
+      </a>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/Yashendra-org/Form-Fixer">
+        <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Yashendra-org&repo=Form-Fixer&theme=tokyonight&bg_color=161b22&border_color=1f2937&title_color=00D4FF&icon_color=00D4FF&text_color=c9d1d9&border_radius=12" alt="Form-Fixer" width="100%"/>
+      </a>
+    </td>
+  </tr>
+</table>
 
 </div>
 
