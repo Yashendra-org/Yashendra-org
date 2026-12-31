@@ -18,7 +18,7 @@
 
 ---
 
-<img align="right" alt="coding gif" width="360" src="./assets/coding-hacker.gif"/>
+<img align="right" alt="coding gif" width="250" style="border-radius: 12px; margin-top: 20px;" src="./assets/coding-hacker.gif"/>
 
 ## ⚡ Hey, I'm Yashendra!
 
