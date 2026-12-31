@@ -107,32 +107,10 @@ yashendra = Developer(
 
 <br/><br/>
 
-<table>
-  <tr>
-    <td width="50%" valign="top" align="center">
-      <a href="https://github.com/Yashendra-org/EcoPolicy-RAG-an-AI-powered-Municipal-Waste-Sustainability-Policy-Assistant">
-        <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Yashendra-org&repo=EcoPolicy-RAG-an-AI-powered-Municipal-Waste-Sustainability-Policy-Assistant&theme=tokyonight&bg_color=161b22&border_color=1f2937&title_color=00D4FF&icon_color=00D4FF&text_color=c9d1d9&border_radius=12" alt="EcoPolicy-RAG" width="100%"/>
-      </a>
-    </td>
-    <td width="50%" valign="top" align="center">
-      <a href="https://github.com/Yashendra-org/Ecom-Purchase-Predictor">
-        <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Yashendra-org&repo=Ecom-Purchase-Predictor&theme=tokyonight&bg_color=161b22&border_color=1f2937&title_color=00D4FF&icon_color=00D4FF&text_color=c9d1d9&border_radius=12" alt="Ecom-Purchase-Predictor" width="100%"/>
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top" align="center">
-      <a href="https://github.com/Yashendra-org/SmarthAI">
-        <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Yashendra-org&repo=SmarthAI&theme=tokyonight&bg_color=161b22&border_color=1f2937&title_color=00D4FF&icon_color=00D4FF&text_color=c9d1d9&border_radius=12" alt="SmarthAI" width="100%"/>
-      </a>
-    </td>
-    <td width="50%" valign="top" align="center">
-      <a href="https://github.com/Yashendra-org/Form-Fixer">
-        <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Yashendra-org&repo=Form-Fixer&theme=tokyonight&bg_color=161b22&border_color=1f2937&title_color=00D4FF&icon_color=00D4FF&text_color=c9d1d9&border_radius=12" alt="Form-Fixer" width="100%"/>
-      </a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/Yashendra-org/SmarthAI"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Yashendra-org&repo=SmarthAI&theme=tokyonight&bg_color=161b22&border_color=1f2937&title_color=00D4FF&icon_color=00D4FF&text_color=c9d1d9&border_radius=12" alt="SmarthAI" width="48%"/></a>
+  <a href="https://github.com/Yashendra-org/Form-Fixer"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Yashendra-org&repo=Form-Fixer&theme=tokyonight&bg_color=161b22&border_color=1f2937&title_color=00D4FF&icon_color=00D4FF&text_color=c9d1d9&border_radius=12" alt="Form-Fixer" width="48%"/></a>
+</p>
 
 </div>
 
@@ -141,6 +119,7 @@ yashendra = Developer(
 | 🌟 Project | 💡 What it does | 🛠 Stack |
 |:--|:--|:--|
 | [🌐 Personal Portfolio](https://github.com/Yashendra-org) | Interactive 3D developer portfolio with AI & chessbot | React · TypeScript · Three.js · GSAP |
+| [✅ Ai_Powered_Task_Manager](https://github.com/Yashendra-org/Ai_Powered_Task_Manager) | AI-powered smart task management system | Python · AI |
 | [🧠 SmarthAI](https://github.com/Yashendra-org/SmarthAI) | AI-powered smart assistant project | Python · AI |
 | [♻️ EcoPolicy-RAG](https://github.com/Yashendra-org/EcoPolicy-RAG-an-AI-powered-Municipal-Waste-Sustainability-Policy-Assistant) | Municipal Waste & Sustainability Policy RAG Assistant | Python · RAG · LLM |
 | [🛒 Ecom-Purchase-Predictor](https://github.com/Yashendra-org/Ecom-Purchase-Predictor) | E-commerce customer purchase prediction system | Python · Scikit-learn · Web |
